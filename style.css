@@ -28,7 +28,13 @@ button,input{font:inherit;letter-spacing:inherit;color:inherit}
 .yellow{background:var(--yellow)}
 
 /* Header */
-header{padding-top:78px}
+.top .w{display:flex;height:78px}
+.brand{display:flex;align-items:center;gap:16px;padding:3px 0 0 78px}
+.stamp{width:76px;height:57px}
+.wordmark{width:182px;height:25px}
+.home{margin-left:auto;width:199px;border-left:2px solid;display:grid;place-items:center;padding-top:2px;font-size:18.67px;font-weight:700;text-decoration:none}
+@media (hover:hover){.home:hover{background:#000;color:var(--paper)}}
+.top a:focus-visible{outline-offset:-5px}
 .title{border-block:2px solid}
 .title .w{padding:30px 75px 30px 78px;height:154.6px}
 .title p{margin-top:13px}
@@ -69,7 +75,7 @@ header{padding-top:78px}
 .row button:focus-visible{outline-offset:-5px}
 .row .ic,.name,.bar{position:absolute}
 .name{font-size:28px;line-height:40px}
-.bar{left:257px;right:121.3px;height:62.6px;border-radius:5px;background:var(--c)}
+.bar{left:76.5px;right:121.3px;height:62.6px;border-radius:5px;background:var(--c)}
 .chev{transition:transform .2s}
 @media (hover:hover){.row button:hover .chev{transform:translateY(4px)}}
 .row button[aria-expanded=true] .chev.chev{transform:rotate(180deg)}
@@ -227,7 +233,10 @@ footer p{padding:27.6px 34px 23.4px}
   body{font-size:20px;line-height:29px}
   picture{display:block}
 
-  header{padding-top:32px}
+  .top .w{height:70px}
+  .brand{padding-left:var(--p);gap:14px}
+  .stamp{width:68px;height:51px}
+  .home{width:140px}
   .title .w{height:auto;padding:24px var(--p) 22px}
   .title p{margin-top:8px}
   .meta{padding-left:var(--p);height:54px;font-size:var(--small)}
@@ -254,12 +263,12 @@ footer p{padding:27.6px 34px 23.4px}
   .dots li::before{left:6px;top:12px}
 
   /* section rows: icon, name, colour bar, arrow */
-  .row button{display:flex;align-items:center;gap:14px;height:auto!important;padding:16px var(--p)}
-  .row .ic,.name,.bar{position:static}
-  .row .ic{flex:none;width:44px;height:36px}
-  .name{flex:none;width:86px}
-  .bar{flex:1;height:44px}
-  .row .chev{width:40px;height:24px}
+  .row button{display:flex;align-items:center;gap:14px;height:auto!important;padding:14px calc(var(--p) + 18px);padding-right:var(--p)}
+  .row .ic,.name{position:relative;left:auto!important;right:auto!important;top:auto!important}
+  .row .ic{flex:none;width:44px!important;height:34px!important}
+  .name{flex:1;padding-block:8px}
+  .bar{left:var(--p);right:calc(var(--p) + 58px);top:14px!important;bottom:14px;height:auto}
+  .row .chev{width:40px!important;height:24px!important}
 
   .panel,#think-panel,#see-panel,#do-panel{padding:20px var(--p) 56px}
   .panel .time,.cells p,.cells i,.picks span,.btn,.go,.panel .under,.patches p,.tabs button,footer{font-size:var(--small);line-height:24px}
@@ -333,7 +342,11 @@ footer p{padding:27.6px 34px 23.4px}
   h2,h3{font-size:20px;line-height:31px}
   h2.big{font-size:24px;line-height:34px}
 
-  header{padding-top:20px}
+  .top .w{height:62px}
+  .brand{gap:10px;padding-top:0}
+  .stamp{width:56px;height:42px}
+  .wordmark{width:138px;height:19px}
+  .home{width:88px;padding-top:0;font-size:17px}
   .title .w{padding:18px var(--p) 18px}
   /* facts sit in three equal boxes, icon above text */
   .meta{padding-left:0;height:auto}
@@ -349,11 +362,11 @@ footer p{padding:27.6px 34px 23.4px}
   .idea{margin-top:30px}
   .box{padding:18px 18px 20px}
 
-  .row button{gap:12px;padding-block:13px}
-  .row .ic{width:36px;height:32px}
-  .name{font-size:22px;line-height:32px;width:67px}
-  .bar{height:38px}
-  .row .chev{width:32px;height:20px}
+  .row button{gap:12px;padding:12px var(--p) 12px calc(var(--p) + 12px)}
+  .row .ic{width:36px!important;height:30px!important}
+  .name{font-size:22px;line-height:32px}
+  .bar{right:calc(var(--p) + 46px);top:12px!important;bottom:12px}
+  .row .chev{width:32px!important;height:20px!important}
 
   .panel,#think-panel,#see-panel,#do-panel{padding-block:12px 44px}
   .art{aspect-ratio:5/4;margin:22px 0 30px}
